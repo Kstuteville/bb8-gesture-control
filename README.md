@@ -2,7 +2,7 @@
 
 Real-time human–droid interaction prototype using MediaPipe computer vision, MQTT messaging, and a modular robot adapter layer to control a Droid Depot R2-D2.
 
-> **Background:** This project started targeting a Sphero BB-8, but the BB-8 battery failed. The robot layer was redesigned as a pluggable adapter system so the CV + MQTT + decision pipeline runs independently of any specific hardware — and so the droid can be swapped without touching the vision or decision code.
+> **Background:** This project started targeting a Sphero BB-8, but I wanted to make it modular. The robot layer was redesigned as a pluggable adapter system so the CV + MQTT + decision pipeline runs independently of any specific hardware — and so the droid can be swapped without touching the vision or decision code.
 
 ---
 
