@@ -1,0 +1,2 @@
+paho-mqtt==1.6.1
+rerun-sdk==0.32.1

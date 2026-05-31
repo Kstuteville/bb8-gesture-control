@@ -1,0 +1,3 @@
+paho-mqtt==1.6.1
+# spherov2 and bleak removed — no longer using Sphero BB-8
+# Add droid-specific BLE library here when the Droid Depot protocol is available
